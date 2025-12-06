@@ -1,0 +1,23 @@
+/* Efek Hover pada Card Gallery */
+.hover-effect {
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+.hover-effect:hover {
+    transform: translateY(-5px);
+}
+
+/* Bonus: Background Berubah (Syarat Mudah Rubrik) */
+body {
+    background-color: #f8f9fa; /* Warna dasar */
+}
+
+/* Jika layar lebih besar dari 768px (Desktop), pakai gambar */
+@media (min-width: 768px) {
+    body {
+        /* Ganti URL ini dengan gambar background Anda */
+        background-image: url('../assets/background-desktop.jpg'); 
+        background-size: cover;
+        background-attachment: fixed;
+    }
+}

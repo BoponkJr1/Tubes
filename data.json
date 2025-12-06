@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Gustave Dore",
+    "desc": "Karya seni klasik dengan detail tinggi.",
+    "image": "assets/gustave.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Lune Series",
+    "desc": "Ilustrasi bertema bulan dan malam.",
+    "image": "assets/lune.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Maele Portrait",
+    "desc": "Potret karakter dengan gaya modern.",
+    "image": "assets/maele.jpg"
+  }
+]
